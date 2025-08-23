@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+        .invoice-container { max-width: 800px; margin: 0 auto; border: 1px solid #ddd; padding: 20px; }
+        .header { text-align: center; border-bottom: 2px solid #000; padding-bottom: 20px; }
+        .info-section { margin: 20px 0; }
+        .sender-info, .client-info { margin-bottom: 20px; }
+        .invoice-details { margin: 20px 0; font-size: 14px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .total { font-size: 16px; font-weight: bold; text-align: right; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="invoice-container">
+        <div class="header">
+            <h1>Invoice</h1>
+            <p>Invoice Number: [INVOICE_NUMBER]</p>
+            <p>Date: [DATE]</p>
+        </div>
+
+        <div class="info-section">
+            <div class="sender-info">
+                <h3>Sender Information</h3>
+                <p>Company Name: [SENDER_COMPANY]</p>
+                <p>Address: [SENDER_ADDRESS]</p>
+                <p>Contact: [SENDER_CONTACT]</p>
+            </div>
+
+            <div class="client-info">
+                <h3>Client Information</h3>
+                <p>Name: [CLIENT_NAME]</p>
+                <p>Address: [CLIENT_ADDRESS]</p>
+                <p>Contact: [CLIENT_CONTACT]</p>
+            </div>
+        </div>
+
+        <div class="invoice-details">
+            <h3>Items</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Description</th>
+                        <th>Quantity</th>
+                        <th>Rate</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="total">
+            <p>Total Amount: $[TOTAL_AMOUNT]</p>
+        </div>
+    </div>
+</body>
+</html>
